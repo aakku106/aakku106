@@ -9,7 +9,7 @@
  </div>
 
 
-- I'm Adarasha Gaihre,<br> -  IT student from Nepal 🇳🇵,<br> - 📫 How to reach me: adarasha.gaihre106@gmail.com , www.adarashagaihre.com.np<br> - ⚡ Fun fact: i am in love with 🦚: coding💻, drawing 🖌️, and Watching anime 🦊.<br> - 🌱 I’m currently learning  Go, C, Zig , Next
+- I'm Adarasha Gaihre,<br> -  IT student from Nepal 🇳🇵,<br> - 📫 How to reach me: adarasha.gaihre106@gmail.com , aakku@adarashagaihre.com.np, www.adarashagaihre.com.np<br> - ⚡ Fun fact: i am in love with 🦚: coding💻, drawing 🖌️, and Watching anime 🦊, and Chess ♟️.<br> - 🌱 I’m currently learning  Go.
 </br>
 
 ---
