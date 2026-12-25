@@ -97,11 +97,12 @@
 </div>
 <br>
 <br>
-<div align="left">
+<div align="center">
 
- 
-  ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aakku106&limit=5&theme=holi&combine_all_yearly_contributions=true&border_radius=16)
+### 🔝 Top Works
+
+[HotEdge](https://github.com/aakku106/HotEdge) · [HoneyberriDB](https://github.com/aakku106/HoneyberriDB) · [Glacier](https://github.com/aakku106/Glacier)
+
 </div>
 
 <br/>
