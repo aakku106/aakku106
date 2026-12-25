@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="226" viewBox="0 0 380 226" role="img" aria-labelledby="glacier-title glacier-desc">
+  <title id="glacier-title">Glacier</title>
+  <desc id="glacier-desc">IoT flood detection and prevention system with live dashboard and automated flood gates.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2338"/>
+      <stop offset="0.55" stop-color="#0a1424"/>
+      <stop offset="1" stop-color="#080e18"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="divider" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#67e8f9" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="10" y="10" width="360" height="206" rx="20"/>
+    </clipPath>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <style>
+    .glow { animation: breathe 7s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .62; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect x="10" y="10" width="360" height="206" fill="url(#bg)"/>
+    <rect x="10" y="10" width="360" height="206" fill="url(#grid)"/>
+    <circle class="glow" cx="350" cy="16" r="135" fill="url(#glow1)"/>
+    <circle cx="16" cy="220" r="125" fill="url(#glow2)"/>
+  </g>
+  <rect x="10" y="10" width="360" height="206" rx="20" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+  <rect x="32" y="21" width="46" height="3" rx="1.5" fill="url(#iconBg)"/>
+  <g filter="url(#shadow)">
+    <rect x="32" y="34" width="46" height="46" rx="13" fill="url(#iconBg)"/>
+  </g>
+  <path d="M 41 63 L 52 45 L 58.5 55 L 63.5 49 L 74.5 63 Z" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M 52 45 L 55.6 51.8 L 53.2 53.2 L 51.2 50.6 L 49 53.4 L 47.5 51.2 Z" fill="#bae6fd" fill-opacity="0.7"/>
+  <path d="M 41 68 Q 46.5 64.8 52 68 T 63 68 T 74.5 68" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round"/>
+  <text x="348" y="60" text-anchor="end" fill="#67e8f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">03 · IOT SYSTEM</text>
+  <text x="32" y="112" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4">Glacier</text>
+  <text x="32" y="139" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">IoT flood detection &amp; prevention system</text>
+  <text x="32" y="158" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">with live dashboard &amp; auto flood gates.</text>
+  <line x1="32" y1="174" x2="348" y2="174" stroke="url(#divider)" stroke-width="1"/>
+  <circle cx="38" cy="195" r="4" fill="#38bdf8"/>
+  <text x="49" y="199.5" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">C++</text>
+  <rect x="87" y="185" width="51" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#67e8f9" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="97" y="198.5" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">ESP32</text>
+  <rect x="145" y="185" width="35" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#67e8f9" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="155" y="198.5" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">IoT</text>
+  <rect x="187" y="185" width="76" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#67e8f9" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="197" y="198.5" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Dashboard</text>
+  <circle cx="331" cy="195" r="13" fill="#22d3ee" fill-opacity="0.10" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1"/>
+  <path d="M 326 200 L 336 190 M 329 190 H 336 V 197" fill="none" stroke="#cffafe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

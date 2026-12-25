@@ -101,7 +101,9 @@
 
 ### 🔝 Top Works
 
-[HotEdge](https://github.com/aakku106/HotEdge) · [HoneyberriDB](https://github.com/aakku106/HoneyberriDB) · [Glacier](https://github.com/aakku106/Glacier)
+<p align="center">
+  <a href="https://github.com/aakku106/HotEdge"><img src="assets/top-works/hotedge.svg" alt="HotEdge — free, open-source macOS trackpad gesture app" width="32%"></a><a href="https://github.com/aakku106/HoneyberriDB"><img src="assets/top-works/honeyberridb.svg" alt="HoneyberriDB — fast, lightweight key-value database with SQL compatibility in Go" width="32%"></a><a href="https://github.com/aakku106/Glacier"><img src="assets/top-works/glacier.svg" alt="Glacier — IoT flood detection and prevention system" width="32%"></a>
+</p>
 
 </div>
 
