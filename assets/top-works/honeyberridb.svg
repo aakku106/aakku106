@@ -3,39 +3,39 @@
   <desc id="honeyberridb-desc">Fast, lightweight key-value database with SQL compatibility, written in Go.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22152a"/>
-      <stop offset="0.55" stop-color="#11101a"/>
-      <stop offset="1" stop-color="#0d0c14"/>
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#131c31"/>
+      <stop offset="1" stop-color="#0d1424"/>
     </linearGradient>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fcd34d" stop-opacity="0.95"/>
-      <stop offset="0.45" stop-color="#fb7185" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.45" stop-color="#fb7185" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0.18"/>
     </linearGradient>
     <linearGradient id="iconBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fbbf24"/>
-      <stop offset="0.55" stop-color="#f97316"/>
-      <stop offset="1" stop-color="#fb7185"/>
+      <stop offset="0.55" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#e11d48"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#fde68a"/>
     </linearGradient>
     <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#fb7185" stop-opacity="0.26"/>
-      <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
+      <stop offset="0" stop-color="#e11d48" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e11d48" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="divider" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fcd34d" stop-opacity="0.55"/>
-      <stop offset="0.6" stop-color="#fcd34d" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#fcd34d" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#fbbf24" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
-      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
     <clipPath id="clip">
       <rect x="10" y="10" width="360" height="206" rx="20"/>
@@ -63,17 +63,17 @@
   <path d="M 55 40.8 L 61.5 44.55 L 61.5 52.05 L 55 55.8 L 48.5 52.05 L 48.5 44.55 Z" fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-width="1.7" stroke-opacity="0.95" stroke-linejoin="round"/>
   <path d="M 48.6 57.1 L 55.1 60.85 L 55.1 68.35 L 48.6 64.6 L 42.1 60.85 L 42.1 53.35 Z" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-width="1.7" stroke-opacity="0.88" stroke-linejoin="round"/>
   <path d="M 61.4 57.1 L 67.9 60.85 L 67.9 68.35 L 61.4 64.6 L 54.9 60.85 L 54.9 53.35 Z" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-width="1.7" stroke-opacity="0.88" stroke-linejoin="round"/>
-  <text x="348" y="60" text-anchor="end" fill="#fcd34d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">02 · DATABASE</text>
+  <text x="348" y="60" text-anchor="end" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">02 · DATABASE</text>
   <text x="32" y="112" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4">HoneyberriDB</text>
-  <text x="32" y="139" fill="#d6d3d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Fast, lightweight key-value database</text>
-  <text x="32" y="158" fill="#d6d3d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">with SQL compatibility, written in Go.</text>
+  <text x="32" y="139" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Fast, lightweight key-value database</text>
+  <text x="32" y="158" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">with SQL compatibility, written in Go.</text>
   <line x1="32" y1="174" x2="348" y2="174" stroke="url(#divider)" stroke-width="1"/>
   <circle cx="38" cy="195" r="4" fill="#00add8"/>
   <text x="49" y="199.5" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Go</text>
   <rect x="78" y="185" width="40" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="88" y="198.5" fill="#e7e5e4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">SQL</text>
+  <text x="88" y="198.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">SQL</text>
   <rect x="125" y="185" width="71" height="20" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="135" y="198.5" fill="#e7e5e4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Key-Value</text>
-  <circle cx="331" cy="195" r="13" fill="#fbbf24" fill-opacity="0.10" stroke="#fcd34d" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="135" y="198.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Key-Value</text>
+  <circle cx="331" cy="195" r="13" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1"/>
   <path d="M 326 200 L 336 190 M 329 190 H 336 V 197" fill="none" stroke="#fef3c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
